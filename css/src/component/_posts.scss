@@ -16,6 +16,19 @@
             color: white;
         }
     }
+    &.white {
+        background: white;
+        background-size: contain;
+        &:before {
+            display: none;
+        }
+        h2 {
+            color: $navy;
+        }
+        .posts-list .entry h4 a {
+            color: $navy;
+        }
+    }
     h2 {
         position: relative;
         z-index: 1;

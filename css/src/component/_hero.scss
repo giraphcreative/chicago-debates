@@ -1,6 +1,5 @@
 .hero-container {
     position: relative;
-    z-index: 1;
     &.no-content {
         .hero-header {
             height: 100%;
@@ -88,13 +87,13 @@
             }
         }
     }
-    .hero-content {
+    .hero-content { 
         @include padding;
         @include respond-to( $bp-s) {
-            padding: 30px 40% 30% 5%;
+            padding: 30px 40% 10% 5%;
         }
         @include respond-to( $bp-m) {
-            padding: 30px 40% 20% 5%;
+            padding: 30px 40% 10% 5%;
         }
         @include respond-to( $bp-xl) {
             padding: 30px 40% 10% 5%;
@@ -108,13 +107,15 @@
         background-position: bottom right;
         margin-top: -50px;
         @include respond-to( $bp-s) {
-            background-position: bottom right;
+            background-position: bottom center;
             position: absolute;
+            pointer-events: none;
             right: 0;
             bottom: 0;
-            height: 100%;
-            width: 36%;
+            height: 115%;
+            width: 45%;
             margin-top: 0;
+            z-index: 3;
         }
     }
 }

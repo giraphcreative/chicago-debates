@@ -48,4 +48,38 @@
             }
         }
     }
+    &.cutout {
+        display: flex;
+        flex-direction: column-reverse;
+        @include respond-to( $bp-m ) {
+            flex-direction: inherit;
+            align-items: flex-end;
+        }
+        padding: 0;
+        .photo {
+            text-align: left;
+            width: 100%;
+            @include respond-to( $bp-m) {
+                width: auto;
+                flex: 1 1 400px;
+            }
+            @include respond-to( $bp-l ) {
+                flex: 1 1 500px;
+                padding-top: 50px;
+            }
+            img {
+                display: block;
+            }
+        }
+        .quote {
+            @include padding;
+            @include respond-to( $bp-m) {
+                margin-top: 100px;
+                flex: 1 1 fit-content;
+                &:after {
+                    top: -60px;
+                }
+            }
+        }
+    }
 }

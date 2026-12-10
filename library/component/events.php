@@ -14,7 +14,7 @@ if ( !empty( $category ) && !empty( $title ) && !empty( $intro ) ) : ?>
             <h2><?php print $title ?></h2>
             <div class="line coral"></div>
         </div>
-        <div class="event-intro">
+        <div class="events-intro">
             <?php print $intro; ?>
             <?php if ( !empty( $more_link ) ) : ?><p class="more-events"><a href="<?php print $more_link ?>" class="btn">View Events</a></p><?php endif; ?>
         </div>

@@ -1918,7 +1918,7 @@
                             "label": "Theme",
                             "name": "theme",
                             "aria-label": "",
-                            "type": "radio",
+                            "type": "select",
                             "instructions": "",
                             "required": 0,
                             "conditional_logic": 0,
@@ -1929,15 +1929,21 @@
                             },
                             "choices": {
                                 "white": "White",
+                                "gradient": "White w\/ Gradient",
                                 "navy": "Navy"
                             },
                             "default_value": "white",
                             "return_format": "value",
+                            "multiple": 0,
                             "allow_null": 0,
-                            "other_choice": 0,
                             "allow_in_bindings": 0,
-                            "layout": "horizontal",
-                            "save_other_choice": 0
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "create_options": 0,
+                            "save_options": 0,
+                            "allow_custom": 0,
+                            "search_placeholder": ""
                         },
                         {
                             "key": "field_6815181a45dc0",
@@ -2117,6 +2123,32 @@
                             "mime_types": "",
                             "allow_in_bindings": 0,
                             "preview_size": "large"
+                        },
+                        {
+                            "key": "field_6b19e70032415",
+                            "label": "Style",
+                            "name": "style",
+                            "aria-label": "",
+                            "type": "radio",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "standalone": "Standalone",
+                                "cutout": "Cutout"
+                            },
+                            "default_value": "standalone",
+                            "return_format": "value",
+                            "allow_null": 0,
+                            "other_choice": 0,
+                            "allow_in_bindings": 0,
+                            "layout": "horizontal",
+                            "save_other_choice": 0
                         },
                         {
                             "key": "field_67d9dc2839edb",
@@ -2725,12 +2757,12 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "allow_ai_access": false,
+    "enable_acf_abilities": 1,
     "ai_description": "",
     "acfe": {
         "autosync": [
             "json"
         ]
     },
-    "modified": 1795534138
+    "modified": 1796860345
 }

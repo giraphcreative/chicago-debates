@@ -62,12 +62,6 @@
     }
 
     .events-list {
-        @include respond-to( $bp-m ) {
-            display: flex;
-            flex-flow: column;
-        }
-
-        
         .event {
             flex: 1;
             display: flex;
@@ -137,7 +131,55 @@
     }
 
     &.card {
+        display: block;
+
+        .intro {
+            @include respond-to( $bp-m ) {
+                padding-bottom: 1%;
+                display: flex;
+                align-items: center;
+                .events-title {
+                    flex: 1 1 45%;
+                    margin-right: 5%;
+                }
+                .events-intro {
+                    flex: 1 1 50%;
+                }
+            }
+        }
         
+        .events-list {
+            .event {
+                display: block;
+            }
+
+            @include respond-to( $bp-m ) {
+                display: flex;
+                flex-wrap: nowrap;
+                flex-flow: inherit;
+                margin-right: -3.3333%;
+
+                .event {
+                    flex: 1 1 30%;
+                    margin: 0 3.3333% 0 0;
+
+                    .event-photo {
+                        display: block;
+                        overflow: hidden;
+                        border-radius: 20px;
+                        margin-bottom: 7%;
+
+                        img {
+                            display: block;
+                        }
+                    }
+
+                    &:nth-child( 4 ) {
+                        display: none;
+                    }
+                }
+            }
+        }
     }
 }
 
