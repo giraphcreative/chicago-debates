@@ -18,10 +18,10 @@
         background-size: cover;
         padding: 60px 5% 20px 5%;
         @include respond-to( $bp-s) {
-            padding: 100px 40% 45px 5%;
+            padding: 30px 5%;
         }
         @include respond-to( $bp-m) {
-            padding: 100px 40% 45px 5%;
+            padding: 50px 5%;
         }
         @include respond-to( $bp-l) {
             padding: 100px 40% 45px 5%;
@@ -90,13 +90,16 @@
     .hero-content { 
         @include padding;
         @include respond-to( $bp-s) {
-            padding: 30px 40% 10% 5%;
+            padding: 30px 5%;
         }
         @include respond-to( $bp-m) {
-            padding: 30px 40% 10% 5%;
+            padding: 30px 45% 30px 5%;
         }
-        @include respond-to( $bp-xl) {
-            padding: 30px 40% 10% 5%;
+        @include respond-to( $bp-xl ) {
+            padding: 30px 45% 10% 5%;
+        }
+        @include respond-to( $bp-xxl) {
+            padding: 30px 49% 4% 5%;
             font-size: 1.2em;
         }
     }
@@ -106,14 +109,14 @@
         background-repeat: no-repeat;
         background-position: bottom right;
         margin-top: -50px;
-        @include respond-to( $bp-s) {
+        @include respond-to( $bp-m) {
             background-position: bottom center;
             position: absolute;
             pointer-events: none;
             right: 0;
             bottom: 0;
             height: 115%;
-            width: 45%;
+            width: 48%;
             margin-top: 0;
             z-index: 3;
         }
