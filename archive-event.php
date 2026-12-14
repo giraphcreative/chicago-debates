@@ -6,10 +6,10 @@
 get_header(); 
 
 ?>
-<div class="title navy">
+<div class="title gradient">
 	<div class="title-column">
 		<h1>Upcoming Events</h1>
-		<div class="stars"></div>
+		<div class="line yellow"></div>
 	</div>
 </div>
 
