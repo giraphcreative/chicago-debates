@@ -6,19 +6,24 @@
 get_header(); 
 
 ?>
-<div class="posts-container <?php print $theme; ?>">
-	<?php if ( have_posts() ) : ?>
-		<div class="posts-list">
-			<?php while ( have_posts() ) : the_post(); ?>
-			<div class="entry">
-				<a href="<?php the_permalink(); ?>"><?php the_post_thumbnail(); ?></a>
-				<h4><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h4>
-			</div><?php
-			endwhile; ?>
-		</div>
-	<?php else : ?>
-		<p>There are currently no posts to list here.</p>
-	<?php endif; ?>
+
+<div class="title gradient">
+	<div class="title-column">
+		<h1><?php print get_the_archive_title() ?></h1>
+		<div class="line yellow"></div>
+	</div>
+</div>
+
+
+<div class="posts-container white">
+	<div class="posts-list">
+		<?php while ( have_posts() ) : the_post(); ?>
+		<div class="entry">
+			<a href="<?php the_permalink(); ?>"><?php the_post_thumbnail(); ?></a>
+			<h4><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h4>
+		</div><?php
+		endwhile; ?>
+	</div>
 </div>
 <?php 
 

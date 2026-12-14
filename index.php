@@ -13,14 +13,14 @@ if ( is_search() ) {
 
 if ( have_posts() ) : ?>
 
-<div class="title navy">
+<div class="title gradient">
 	<div class="title-column">
 		<h1><?php print $title ?></h1>
-		<div class="stars"></div>
+		<div class="line yellow"></div>
 	</div>
 </div>
 
-<div class="posts-container <?php print $theme; ?>">
+<div class="posts-container white">
 	<div class="posts-list">
 		<?php while ( have_posts() ) : the_post(); ?>
 		<div class="entry">

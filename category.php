@@ -12,31 +12,26 @@
 get_header();
 
 if ( have_posts() ) : ?>
-	<div class="title navy">
-		<div class="title-column">
-			<h1><?php printf( single_cat_title( '', false ) ) ?></h1>
-			<div class="stars"></div>
-		</div>
+<div class="title gradient">
+	<div class="title-column">
+		<h1><?php printf( single_cat_title( '', false ) ) ?></h1>
+		<div class="line yellow"></div>
 	</div>
-
-	<div class="posts-container <?php print $theme; ?>">
-		<?php if ( have_posts() ) : ?>
-			<div class="posts-list">
-				<?php while ( have_posts() ) : the_post(); ?>
-				<div class="entry">
-					<a href="<?php the_permalink(); ?>"><?php the_post_thumbnail(); ?></a>
-					<h4><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h4>
-				</div><?php
-				endwhile; ?>
-			</div>
-		<?php else : ?>
-			<p>There are currently no posts to list here.</p>
-		<?php endif; ?>
+</div>
+<div class="posts-container white">
+	<div class="posts-list">
+		<?php while ( have_posts() ) : the_post(); ?>
+		<div class="entry">
+			<a href="<?php the_permalink(); ?>"><?php the_post_thumbnail(); ?></a>
+			<h4><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h4>
+		</div><?php
+		endwhile; ?>
 	</div>
+</div>
 	<?php 
 endif;
 
-paginate(); 
+pagination(); 
 
 get_footer();
 

@@ -40,7 +40,7 @@
 
     &.gradient {
         background: url(../img/bg-gradient.svg) center center repeat-y;
-        background-size: contain;
+        background-size: cover;
     }
 
     @include respond-to( $bp-m ) {
